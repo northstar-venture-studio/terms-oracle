@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "terms-oracle": {
+      "url": "https://terms.northstarventurestudio.com/mcp"
+    }
+  }
+}

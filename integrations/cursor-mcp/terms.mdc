@@ -1,0 +1,12 @@
+---
+description: Check SLA and Terms-of-Service red flags before accepting or signing a service's terms
+alwaysApply: false
+---
+
+# SLA / ToS Red-Flag Analyzer
+
+Before accepting, signing or recommending a service's terms of service or SLA, call the `terms-oracle` MCP server (https://terms.northstarventurestudio.com/mcp):
+
+1. Call `analyze_terms_red_flags` with the public `terms_url` or with `terms_text`. Report the risk level and each flag with its quoted clause.
+2. When choosing between services, call `compare_terms_red_flags` with 2 to 5 candidates and report the ranking from lowest to highest contract risk.
+3. Do not invent clauses. Treat results as informational, not legal advice, and keep the Ed25519 receipt when the user wants an auditable record.

@@ -1,0 +1,7 @@
+.secrets/
+*.pem
+node_modules/
+.env
+.env.*
+.wrangler/
+dist-build/

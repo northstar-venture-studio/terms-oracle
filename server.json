@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.northstar-venture-studio/terms-oracle",
+  "title": "SLA / ToS Red-Flag Analyzer",
+  "description": "Deterministic SLA and Terms-of-Service red-flag analysis with quoted clauses, for purchasing agents.",
+  "repository": {
+    "url": "https://github.com/northstar-venture-studio/terms-oracle",
+    "source": "github"
+  },
+  "websiteUrl": "https://terms.northstarventurestudio.com/llms.txt",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://terms.northstarventurestudio.com/mcp"
+    }
+  ]
+}

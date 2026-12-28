@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "terms-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://terms.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}
