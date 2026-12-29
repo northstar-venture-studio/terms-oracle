@@ -1,5 +1,7 @@
 # SLA / ToS Red-Flag Analyzer
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northstar-venture-studio-terms-oracle-7a96b3ea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northstar-venture-studio-terms-oracle-7a96b3ea)
+
 Deterministic SLA and Terms-of-Service red-flag analysis for purchasing, procurement and signup agents, before they accept or sign a service's terms.
 
 - **`analyze_terms_red_flags`**: scans a public https `terms_url` (SSRF-guarded fetch) or pasted `terms_text` for contract red flags: auto-renewal, cancellation notice periods, price-change rights, unilateral changes to terms, binding arbitration, class-action and jury-trial waivers, AI-training use of customer content, broad content licenses, liability caps, termination for convenience, customer indemnity, uptime SLA and service credits (including their absence), and governing law. Each flag has a severity, a plain-English explanation and a quoted clause with its character offset. Returns a risk score (0-100), risk level, recommendation and category checklist.
